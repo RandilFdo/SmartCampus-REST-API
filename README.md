@@ -1,9 +1,9 @@
 # SmartCampus IoT Management API - Coursework Report
 
 ## 1. Project Information
-* **Student Name:** [Randil Fernando]
-* **Student ID:** [20231388]
-* **Video Demo Link:** [(https://drive.google.com/drive/folders/1MAFIEZxWdM_NE67M1Sb47u5unO03hnYr?usp=sharing)]
+* **Student Name:** Randil Fernando
+* **Student ID:** 20231388
+* **Video Demo Link (Use IIT email):** https://drive.google.com/drive/folders/1MAFIEZxWdM_NE67M1Sb47u5unO03hnYr?usp=sharing 
 * **GitHub Repository:** https://github.com/RandilFdo/SmartCampus-REST-API
 
 ---
